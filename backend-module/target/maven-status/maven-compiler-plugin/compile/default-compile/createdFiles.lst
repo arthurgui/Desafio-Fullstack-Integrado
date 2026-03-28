@@ -1,0 +1,13 @@
+com/example/backend/beneficio/dto/TransferRequest.class
+com/example/ejb/Beneficio.class
+com/example/backend/beneficio/dto/BeneficioUpdateRequest.class
+com/example/backend/beneficio/dto/BeneficioCreateRequest.class
+com/example/backend/beneficio/BeneficioController.class
+com/example/backend/beneficio/ResourceNotFoundException.class
+com/example/backend/beneficio/dto/BeneficioResponse.class
+com/example/backend/BackendApplication.class
+com/example/backend/beneficio/BeneficioService.class
+com/example/backend/beneficio/BeneficioRepository.class
+com/example/backend/WebConfig.class
+com/example/ejb/BeneficioEjbService.class
+com/example/backend/ApiExceptionHandler.class
